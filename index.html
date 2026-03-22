@@ -1,52 +1,74 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <title>她第一次叫我爸爸</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <style>
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
-                   "Microsoft YaHei", sans-serif;
-      background: linear-gradient(180deg, #fff7f3, #fdf1ea);
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-    }
+<title>她第一次叫我爸爸</title>
 
-    .card {
-      background: white;
-      padding: 30px;
-      border-radius: 20px;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-      text-align: center;
-      width: 320px;
-    }
+<style>
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: linear-gradient(180deg, #fff7f3, #fdf1ea);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
 
-    h1 {
-      font-size: 22px;
-      color: #6b4c3b;
-    }
+.card {
+  width: 90%;
+  max-width: 420px;
+  background: white;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  padding: 25px 20px;
+  text-align: center;
+}
 
-    p {
-      color: #8a6f61;
-      font-size: 14px;
-    }
+h1 {
+  font-size: 22px;
+  color: #6b4c3b;
+  margin-bottom: 10px;
+}
 
-    audio {
-      width: 100%;
-      margin-top: 15px;
-    }
-  </style>
+p {
+  font-size: 14px;
+  color: #8a6f61;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+/* 播放器美化 */
+audio {
+  width: 100%;
+  outline: none;
+}
+
+/* 小屏优化 */
+@media (max-width: 400px) {
+  h1 {
+    font-size: 18px;
+  }
+  p {
+    font-size: 13px;
+  }
+}
+</style>
+
 </head>
 
 <body>
 
 <div class="card">
+
   <h1>她第一次叫我爸爸</h1>
-  <p>轻轻点一下，就能听见那一声“爸爸”</p>
+
+  <p>
+    那一刻很轻，但我记了一辈子。<br>
+    点一下播放，听听这一声“爸爸”
+  </p>
 
   <audio controls>
     <source src="dadsound.mp3" type="audio/mpeg">
